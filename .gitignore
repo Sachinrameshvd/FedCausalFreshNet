@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+dist/
+
+# ML Models
+*.pt
+*.pth
+*.h5
+*.pkl
+
+# Database
+*.db
+
+# Environment files
+.env
+
+# OS
+.DS_Store

@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+sqlalchemy
+dowhy
+torch
+flwr
+faster-whisper
+pyttsx3
+sounddevice
+scipy
+requests
+opencv-python
+pandas
+numpy
+networkx
+ultralytics
