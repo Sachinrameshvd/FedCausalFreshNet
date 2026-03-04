@@ -14,3 +14,5 @@ pandas
 numpy
 networkx
 ultralytics
+faiss-cpu
+sentence-transformers

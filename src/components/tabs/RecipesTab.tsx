@@ -12,7 +12,7 @@ interface RecipesTabProps {
 
 export const RecipesTab: React.FC<RecipesTabProps> = ({ recipes, isProcessing, onGenerate }) => {
   return (
-    <motion.div 
+    <motion.div
       id="recipes-tab"
       key="recipes"
       initial={{ opacity: 0, x: 20 }}
@@ -27,10 +27,10 @@ export const RecipesTab: React.FC<RecipesTabProps> = ({ recipes, isProcessing, o
           </div>
           <div>
             <h2 className="text-2xl font-bold">Waste-Reduction Recipes</h2>
-            <p className="text-xs opacity-50 font-mono uppercase">Tamil Nadu Style • Powered by Gemini</p>
+            <p className="text-xs opacity-50 font-mono uppercase tracking-widest">Tamil Nadu Style • Local RAG Model</p>
           </div>
         </div>
-        <button 
+        <button
           onClick={onGenerate}
           disabled={isProcessing}
           className="px-6 py-3 rounded-xl bg-fridge-accent text-fridge-bg font-bold uppercase text-[10px] tracking-widest hover:scale-105 transition-all disabled:opacity-50"

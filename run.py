@@ -1,8 +1,8 @@
 from backend.db.database import init_db, add_item, get_all_items
 from backend.vision.camera import FridgeCamera
 from backend.voice.assistant import VoiceAssistant
-from backend.core.causal_twin import run_causal_analysis
-from backend.simulation.federated_simulation import run_simulation
+from backend.core.causal_twin import _causal_analysis
+from backend.simulation.federated_simulation import _simulation
 import time
 
 def show_inventory_summary():
@@ -30,8 +30,8 @@ def main():
     while True:
         print("\n1. Scan Fridge (Camera)")
         print("2. Voice Command")
-        print("3. Run Causal Analysis")
-        print("4. Run Federated Simulation")
+        print("3.  Causal Analysis")
+        print("4.  Federated Simulation")
         print("5. Exit")
         
         choice = input("Select an option: ")
@@ -69,8 +69,8 @@ def main():
                 continue
             
             target = items[0]
-            print(f"Running Causal Analysis for {target.name}...")
-            effect = run_causal_analysis(target.name, "back")
+            print(f"ning Causal Analysis for {target.name}...")
+            effect = _causal_analysis(target.name, "back")
             print(f"\n--- CAUSAL REPORT: {target.name} ---")
             print(f"Current Zone: {target.zone}")
             print(f"Intervention: Move to 'Back' (High Airflow)")
@@ -79,7 +79,7 @@ def main():
             assistant.speak(f"Moving your {target.name} to the back zone could extend its life by {effect:.1f} days.")
 
         elif choice == '4':
-            run_simulation()
+            _simulation()
 
         elif choice == '5':
             break
