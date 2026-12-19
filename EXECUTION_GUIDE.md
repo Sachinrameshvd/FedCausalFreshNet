@@ -20,7 +20,7 @@ The dashboard needs this "brain" to predict spoilage and draw the causal graph.
 1. Open a **Second Terminal**.
 2. Run this command:
    ```bash
-   env/bin/uvicorn backend.main:app --reload
+   env/bin/python -m uvicorn backend.main:app --reload
    ```
 
 ---

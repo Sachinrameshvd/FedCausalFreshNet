@@ -6,7 +6,7 @@ def get_evaluate_fn():
     # In a real app, the server might have a small test dataset.
     # We will skip server-side centralized evaluation for this demo.
     return None
-
+    
 def main():
     print("---------------------------------------------------------")
     print("☁️ FCFN LIVE CLOUD SERVER STARTING ☁️")

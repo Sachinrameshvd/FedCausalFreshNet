@@ -19,7 +19,7 @@ trap cleanup SIGINT SIGTERM EXIT
 
 # 1. Start Python Causal Intelligence Backend (Port 8000)
 echo "⚡ [1/3] Starting Python Causal Backend on http://localhost:8000 ..."
-env/bin/uvicorn backend.main:app --host 0.0.0.0 --port 8000 &
+env/bin/python -m uvicorn backend.main:app --host 0.0.0.0 --port 8000 &
 
 # 2. Start Main React Fridge Dashboard (Port 3000)
 echo "📱 [2/3] Starting Main Fridge Dashboard on http://localhost:3000 ..."
